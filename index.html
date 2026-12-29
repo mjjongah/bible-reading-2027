@@ -1,0 +1,781 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#1f5c46" />
+<meta name="application-name" content="성경읽기표" />
+<meta name="apple-mobile-web-app-title" content="성경읽기표" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+<link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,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" />
+<link rel="icon" type="image/png" sizes="16x16" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAACGklEQVR4nG2SvWtUURDFz8zcd9/Hfm822UgShBjFKkkniCBRsLASS/8H/x/BytZWgoitTewiFgaxWNBsQsxmk+zu2/fefXcs8ql4umHmzA9mDrU31nFdBCYSIgClqleF/tU3bOSyEOYwMIk1YAMQfDHJXVa40vsrA10YApF6HLUqidrGwyX1rvi0Z9v58WA0OUmnRVleEIQBMHOzUuk26zdnqvfa4/UuXJ4tN7B12OkNRjw8ORqPvfdXhDgMbci1xMy3q3OdOIxSZpnrtLqeB9PpUcqxjyZZdkYQZhbRFxuP1+7cNeVUg4jG25pOmrP3nyynjyT68n3n9Yf3xgfee0NGWMRy/mx99fbqg9HwkJlcvgLVIKyVXqvNmeVK+Obju2lgtSwNGyERZplk6c/+7nBwYEywMNshQq+/51zRTLNJNiURImGCIWESdgoittZaa4VF1UM1MIaZbBAQUQlAmKCGjYA5L7RUzYvCuYICgqpCvXrnitwVpSJXJcNEZ1dicTkipsX5pd/CJ+PUxAkIMspb9WZnbnG8+80pyBj40rAIiCiuvNp8u/Z160ajvdBdODyoARi50539X/3jwXavx3GFmEBCKy+fAwrQpCjU5TXSuBo+/bFP0M1b8+koO1UiY5MgOBs7/zSAehABCYAh8+cuSDGUalxLGgDgvdd/s3QZygS+16oAlHjvz7cx8f/SeimrAKDmgn5NfwDsd+gdJcX5YQAAAABJRU5ErkJggg==" />
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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" />
+<link rel="manifest" href="manifest.webmanifest" />
+<title>성경읽기표</title>
+<script id="hatch-space-target">
+  (() => {
+    const params = new URLSearchParams(location.hash.slice(1));
+    const root = document.documentElement;
+    const target = params.get("hatch_target");
+    if (target === "tv" || target === "charm" || target === "display_glasses") root.dataset.hatchTarget = target;
+    const widget = params.get("hatch_view") === "widget";
+    root.dataset.hatchView = widget ? "widget" : "app";
+    if (widget) {
+      root.dataset.hatchWidget = params.get("hatch_widget") || "default";
+      root.dataset.hatchInstance = params.get("hatch_instance") || "";
+      const sizes = ["small", "medium", "large", "watch", "watch_round"];
+      root.dataset.hatchSize = sizes.includes(params.get("hatch_size")) ? params.get("hatch_size") : "small";
+      const style = document.createElement("style");
+      style.textContent = 'html[data-hatch-view="widget"], html[data-hatch-view="widget"] body { background: transparent; }';
+      document.head.prepend(style);
+    }
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&family=Noto+Serif+KR:wght@600;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    color-scheme: light dark;
+    --bg:#eef1ec;
+    --surface:#ffffff;
+    --surface-2:#f4f6f1;
+    --ink:#1d2a24;
+    --ink-2:#5b6b62;
+    --line:#dde3da;
+    --accent:#1f5c46;
+    --accent-ink:#ffffff;
+    --accent-soft:#e2efe7;
+    --gold:#b07d2b;
+    --gold-soft:#f7ecd4;
+    --miss:#b4452f;
+    --miss-soft:#f9e7e1;
+    --partial:#c98a1b;
+    --shadow:0 10px 30px rgba(29,42,36,.08);
+    --radius:18px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#101613;
+      --surface:#1a211d;
+      --surface-2:#222b26;
+      --ink:#edf2ee;
+      --ink-2:#a7b5ab;
+      --line:#2e3a33;
+      --accent:#3d9b76;
+      --accent-ink:#0d1a13;
+      --accent-soft:#1e3329;
+      --gold:#d9a94e;
+      --gold-soft:#38301d;
+      --miss:#e07a5f;
+      --miss-soft:#3a2620;
+      --partial:#e0aa4e;
+      --shadow:0 10px 30px rgba(0,0,0,.35);
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Noto Sans KR",-apple-system,"Apple SD Gothic Neo",sans-serif;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  button{font:inherit;cursor:pointer;color:inherit}
+  button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+  .wrap{max-width:1020px;margin:0 auto;padding:20px 16px 48px}
+  .overline{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.02em;margin:4px 2px 0}
+  h1{
+    font-family:"Noto Serif KR",serif;font-weight:900;
+    font-size:clamp(26px,5.4vw,38px);line-height:1.25;margin:6px 2px 4px;
+  }
+  .sub{color:var(--ink-2);font-size:14.5px;margin:0 2px 18px;line-height:1.55}
+
+  .grid{display:grid;gap:16px}
+  @media(min-width:860px){
+    .grid{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:start}
+    .col{display:grid;gap:16px}
+  }
+  .col{display:grid;gap:16px;min-width:0}
+  .card{
+    background:var(--surface);border:1px solid var(--line);
+    border-radius:var(--radius);box-shadow:var(--shadow);padding:20px;
+  }
+
+  /* 오늘 / 선택한 날 */
+  .day-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .day-kicker{font-size:12.5px;font-weight:800;color:var(--gold);letter-spacing:.06em}
+  .day-title{font-family:"Noto Serif KR",serif;font-size:24px;font-weight:900;margin:3px 0 2px;line-height:1.3}
+  .day-status{font-size:13.5px;color:var(--ink-2)}
+  .badge{
+    flex:none;font-size:12.5px;font-weight:800;padding:6px 11px;border-radius:999px;
+    background:var(--surface-2);color:var(--ink-2);border:1px solid var(--line);
+  }
+  .badge.done{background:var(--accent-soft);color:var(--accent);border-color:transparent}
+  .badge.missed{background:var(--miss-soft);color:var(--miss);border-color:transparent}
+
+  .items{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px}
+  .item{
+    display:flex;align-items:center;gap:14px;width:100%;text-align:left;
+    min-height:64px;padding:12px 14px;border-radius:14px;
+    background:var(--surface-2);border:1.5px solid var(--line);
+    transition:border-color .15s,background .15s;
+  }
+  .item:active{transform:scale(.995)}
+  .item .box{
+    flex:none;width:30px;height:30px;border-radius:9px;
+    border:2px solid var(--ink-2);display:grid;place-items:center;color:transparent;
+    transition:background .15s,border-color .15s,color .15s;
+  }
+  .item .box svg{width:18px;height:18px}
+  .item.checked{border-color:var(--accent);background:var(--accent-soft)}
+  .item.checked .box{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+  .item .name{font-family:"Noto Serif KR",serif;font-size:19px;font-weight:700;line-height:1.35}
+  .item.checked .name{color:var(--ink-2);text-decoration:line-through;text-decoration-thickness:1.5px}
+  .item .abbr{margin-left:auto;flex:none;font-size:13px;font-weight:700;color:var(--ink-2);
+    background:var(--surface);border:1px solid var(--line);padding:4px 9px;border-radius:999px}
+  .empty-day{
+    margin-top:16px;padding:18px;border-radius:14px;background:var(--gold-soft);
+    font-size:15px;line-height:1.6;
+  }
+  .day-actions{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+  .btn{
+    min-height:48px;padding:10px 18px;border-radius:13px;border:1.5px solid var(--line);
+    background:var(--surface);font-weight:700;font-size:15px;
+  }
+  .btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);flex:1}
+  .btn.primary[disabled]{opacity:.45;cursor:default}
+  .btn.ghost{color:var(--ink-2)}
+
+  /* 통계 */
+  .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+  @media(min-width:560px){.stats{grid-template-columns:repeat(4,1fr)}}
+  .stat{background:var(--surface-2);border:1px solid var(--line);border-radius:14px;padding:14px}
+  .stat .v{font-family:"Noto Serif KR",serif;font-size:26px;font-weight:900;line-height:1.15}
+  .stat .v small{font-size:14px;font-weight:700;color:var(--ink-2)}
+  .stat .k{font-size:12.5px;font-weight:700;color:var(--ink-2);margin-top:3px}
+  .bar{height:12px;border-radius:999px;background:var(--surface-2);border:1px solid var(--line);overflow:hidden;margin-top:16px}
+  .bar>i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--gold));border-radius:999px;transition:width .4s ease}
+  .bar-note{font-size:13px;color:var(--ink-2);margin-top:8px}
+  .card h2{font-family:"Noto Serif KR",serif;font-size:19px;font-weight:900;margin:0 0 4px}
+  .card .hint{font-size:13.5px;color:var(--ink-2);margin:0;line-height:1.55}
+
+  /* 달력 */
+  .cal-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}
+  .cal-title{font-family:"Noto Serif KR",serif;font-size:21px;font-weight:900}
+  .cal-nav{display:flex;gap:6px;align-items:center}
+  .icon-btn{
+    width:44px;height:44px;border-radius:12px;border:1.5px solid var(--line);
+    background:var(--surface);display:grid;place-items:center;
+  }
+  .icon-btn svg{width:20px;height:20px}
+  .icon-btn[disabled]{opacity:.35;cursor:default}
+  .today-btn{min-height:44px;padding:8px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--surface);font-weight:700;font-size:14px}
+  .cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
+  .cal-dow{text-align:center;font-size:12.5px;font-weight:800;color:var(--ink-2);padding:4px 0}
+  .cal-dow.sun{color:var(--miss)}
+  .cal-cell{
+    position:relative;min-height:52px;border-radius:12px;border:1.5px solid transparent;
+    background:var(--surface-2);padding:6px 2px 4px;
+    display:flex;flex-direction:column;align-items:center;gap:3px;
+    font-size:15px;font-weight:700;
+  }
+  .cal-cell.blank{background:transparent;pointer-events:none}
+  .cal-cell .dots{display:flex;gap:3px;height:7px}
+  .cal-cell .dots i{width:7px;height:7px;border-radius:50%;background:var(--line)}
+  .cal-cell .dots i.on{background:var(--accent)}
+  .cal-cell.complete{background:var(--accent-soft);color:var(--accent)}
+  .cal-cell.partial{background:var(--gold-soft)}
+  .cal-cell.missed{background:var(--miss-soft);color:var(--miss)}
+  .cal-cell.rest{color:var(--ink-2);font-weight:500}
+  .cal-cell.today{border-color:var(--gold);box-shadow:inset 0 0 0 1px var(--gold)}
+  .cal-cell.selected{border-color:var(--accent);box-shadow:inset 0 0 0 1.5px var(--accent)}
+  .legend{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:14px;font-size:12.5px;color:var(--ink-2)}
+  .legend span{display:inline-flex;align-items:center;gap:6px}
+  .legend i{width:12px;height:12px;border-radius:4px;display:inline-block}
+  .lg-done{background:var(--accent-soft);border:1px solid var(--accent)}
+  .lg-part{background:var(--gold-soft);border:1px solid var(--partial)}
+  .lg-miss{background:var(--miss-soft);border:1px solid var(--miss)}
+  .lg-today{background:var(--surface);border:2px solid var(--gold)}
+
+  /* 밀린 분량 */
+  .missed-list{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px}
+  .missed-row{
+    display:flex;align-items:center;gap:12px;width:100%;text-align:left;min-height:56px;
+    padding:10px 14px;border-radius:13px;background:var(--surface-2);border:1px solid var(--line);
+  }
+  .missed-row .d{flex:none;font-weight:800;font-size:14.5px}
+  .missed-row .r{color:var(--ink-2);font-size:14px;line-height:1.45}
+  .missed-row .left{margin-left:auto;flex:none;font-size:12.5px;font-weight:800;color:var(--miss);
+    background:var(--miss-soft);padding:4px 9px;border-radius:999px}
+  .all-clear{margin-top:14px;padding:16px;border-radius:13px;background:var(--accent-soft);font-size:15px;line-height:1.6}
+
+  /* 설정 */
+  .settings{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+  .settings .btn{min-height:44px;font-size:14px}
+  .fine{font-size:13px;color:var(--ink-2);line-height:1.65;margin-top:14px}
+  .toast{
+    position:fixed;left:50%;bottom:calc(20px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    transform:translate(-50%,16px);opacity:0;pointer-events:none;transition:.25s;
+    background:var(--ink);color:var(--bg);font-weight:700;font-size:14.5px;
+    padding:13px 20px;border-radius:999px;box-shadow:var(--shadow);z-index:50;
+    max-width:calc(100vw - 32px);text-align:center;
+  }
+  .toast.show{transform:translate(-50%,0);opacity:1}
+
+  .modal-back{
+    position:fixed;inset:0;background:rgba(10,16,13,.55);display:none;
+    align-items:center;justify-content:center;padding:20px;z-index:60;
+  }
+  .modal-back.open{display:flex}
+  .modal{background:var(--surface);border-radius:18px;padding:24px;max-width:380px;width:100%;box-shadow:var(--shadow)}
+  .modal h3{margin:0 0 8px;font-family:"Noto Serif KR",serif;font-size:19px}
+  .modal p{margin:0 0 18px;color:var(--ink-2);font-size:14.5px;line-height:1.6}
+  .modal .row{display:flex;gap:10px}
+  .modal .row .btn{flex:1}
+  .btn.danger{background:var(--miss);border-color:var(--miss);color:#fff}
+
+  /* 위젯 */
+  .widget{display:none}
+  html[data-hatch-view="widget"] .app{display:none}
+  html[data-hatch-view="widget"] .widget{
+    display:flex;flex-direction:column;justify-content:center;gap:6px;
+    height:100dvh;padding:20px 24px;color:var(--ink);
+    font-family:"Noto Sans KR",-apple-system,sans-serif;
+  }
+  .widget .w-date{font-size:12px;font-weight:800;letter-spacing:.05em;color:var(--gold)}
+  .widget .w-title{font-family:"Noto Serif KR",serif;font-size:19px;font-weight:900;line-height:1.3}
+  .widget ul{list-style:none;margin:4px 0;padding:0;display:grid;gap:3px;font-size:15px;font-weight:600}
+  .widget ul li.done{color:var(--ink-2);text-decoration:line-through}
+  .widget .w-prog{font-size:12.5px;color:var(--ink-2);font-weight:700}
+  @media(max-height:200px){
+    .widget .w-prog{display:none}
+    .widget ul{font-size:14px}
+  }
+  @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="app">
+  <div class="wrap">
+    <p class="overline">리드컴 앵글리칸 교회 한인 회중</p>
+    <h1>2027년 성경 통독<br>하루 세 장</h1>
+    <p class="sub" id="introSub">교회 계획표대로 매일 세 장씩 읽고 체크해 보세요.</p>
+
+    <div class="grid">
+      <div class="col">
+        <section class="card" id="dayCard" aria-live="polite"></section>
+
+        <section class="card">
+          <h2>나의 진도</h2>
+          <p class="hint" id="progressHint"></p>
+          <div class="bar" role="progressbar" aria-label="전체 진도율" id="progressBar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="progressFill"></i></div>
+          <p class="bar-note" id="progressNote"></p>
+          <div class="stats" style="margin-top:14px">
+            <div class="stat"><div class="v" id="statRate">0<small>%</small></div><div class="k">진도율</div></div>
+            <div class="stat"><div class="v" id="statDays">0<small>일</small></div><div class="k">완료한 날</div></div>
+            <div class="stat"><div class="v" id="statStreak">0<small>일</small></div><div class="k">연속 읽기</div></div>
+            <div class="stat"><div class="v" id="statMissed">0<small>개</small></div><div class="k">밀린 분량</div></div>
+          </div>
+        </section>
+      </div>
+
+      <div class="col">
+        <section class="card">
+          <div class="cal-head">
+            <div class="cal-title" id="calTitle"></div>
+            <div class="cal-nav">
+              <button class="today-btn" id="goToday" type="button">오늘</button>
+              <button class="icon-btn" id="prevMonth" type="button" aria-label="이전 달">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+              </button>
+              <button class="icon-btn" id="nextMonth" type="button" aria-label="다음 달">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+          </div>
+          <div class="cal-grid" id="calGrid"></div>
+          <div class="legend">
+            <span><i class="lg-done"></i>완료</span>
+            <span><i class="lg-part"></i>읽는 중</span>
+            <span><i class="lg-miss"></i>밀린 날</span>
+            <span><i class="lg-today"></i>오늘</span>
+          </div>
+          <p class="hint" style="margin-top:12px">날짜를 누르면 그날 분량을 보고 체크할 수 있어요.</p>
+        </section>
+
+        <section class="card">
+          <h2>밀린 분량</h2>
+          <p class="hint" id="missedHint"></p>
+          <div id="missedBox"></div>
+        </section>
+      </div>
+    </div>
+
+    <section class="card" style="margin-top:16px">
+      <h2>기록 관리</h2>
+      <p class="hint">체크 기록은 이 기기의 브라우저에 저장돼요. 다른 기기로 옮기거나 백업하려면 기록 파일을 내보내 두세요.</p>
+      <div class="settings">
+        <button class="btn" id="exportBtn" type="button">기록 내보내기</button>
+        <button class="btn" id="importBtn" type="button">기록 가져오기</button>
+        <button class="btn ghost" id="resetBtn" type="button">기록 초기화</button>
+        <input type="file" id="importFile" accept="application/json,.json" hidden>
+      </div>
+      <p class="fine">홈 화면에 추가하기: Safari에서 이 링크를 열고 공유 버튼 → ‘홈 화면에 추가’를 누르면
+      성경 그림 아이콘과 ‘성경읽기표’ 이름으로 추가돼요. 이름이 다르게 나오면 추가 화면에서
+      ‘성경읽기표’로 바꿔 주세요.</p>
+      <p class="fine">계획표 출처: 리드컴 앵글리칸 교회 한인 회중 「2027년 성경 통독 계획표 (하루 세 장)」.
+      7월 31일은 계획표에 분량이 비어 있어 ‘분량 없는 날’로 표시했어요.</p>
+    </section>
+  </div>
+</div>
+
+<section class="widget" id="widget" aria-label="오늘의 성경 읽기"></section>
+
+<div class="toast" id="toast" role="status"></div>
+
+<div class="modal-back" id="resetModal" role="dialog" aria-modal="true" aria-labelledby="resetTitle">
+  <div class="modal">
+    <h3 id="resetTitle">기록을 초기화할까요?</h3>
+    <p>지금까지 체크한 모든 기록이 이 기기에서 지워져요. 되돌릴 수 없으니, 필요하면 먼저 기록을 내보내 두세요.</p>
+    <div class="row">
+      <button class="btn" id="resetCancel" type="button">취소</button>
+      <button class="btn danger" id="resetConfirm" type="button">초기화</button>
+    </div>
+  </div>
+</div>
+
+<script>
+"use strict";
+/* 2027년 성경 통독 계획표 (하루 세 장) — 교회 계획표 전사
+   각 달: 날짜 순서대로, 하루 분량은 "/"로, 날짜는 ";"로 구분. 빈 문자열 = 분량 없는 날(7월 31일) */
+var PLAN = [
+/* 1월 */ "창 1/창 2/마 1;창 3/창 4/마 2;창 5/창 6/마 3;창 7/창 8/마 4;창 9-10/창 11/마 5;창 12/창 13/마 6;창 14/창 15/마 7;창 16/창 17/마 8;창 18/창 19/마 9;창 20/창 21/마 10;창 22/창 23/마 11;창 24/창 25/마 12;창 26/창 27/마 13;창 28/창 29/마 14;창 30/창 31/마 15;창 32/창 33/마 16;창 34/창 35-36/마 17;창 37/창 38/마 18;창 39/창 40/마 19;창 41/창 42/마 20;창 43/창 44/마 21;창 45/창 46/마 22;창 47/창 48/마 23;창 49/창 50/마 24;출 1/출 2/마 25;출 3/출 4/마 26;출 5/출 6/마 27;출 7/출 8/마 28;출 9/출 10/막 1;출 11:1-12:28/출 12:29-51/막 2;출 13/출 14/막 3",
+/* 2월 */ "출 15/출 16/막 4;출 17/출 18/막 5;출 19/출 20/막 6;출 21/출 22/막 7;출 23/출 24/막 8;출 25/출 26/막 9;출 27/출 28/막 10;출 29/출 30/막 11;출 31/출 32/막 12;출 33/출 34/막 13;출 35/출 36/막 14;출 37/출 38/막 15;출 39/출 40/막 16;레 1/레 2-3/눅 1:1-38;레 4/레 5/눅 1:39-80;레 6/레 7/눅 2;레 8/레 9/눅 3;레 10/레 11-12/눅 4;레 13/레 14/눅 5;레 15/레 16/눅 6;레 17/레 18/눅 7;레 19/레 20/눅 8;레 21/레 22/눅 9;레 23/레 24/눅 10;레 25/레 26/눅 11;레 27/민 1/눅 12;민 2/민 3/눅 13;민 4/민 5/눅 14",
+/* 3월 */ "민 6/민 7/눅 15;민 8/민 9/눅 16;민 10/민 11/눅 17;민 12-13/민 14/눅 18;민 15/민 16/눅 19;민 17-18/민 19/눅 20;민 20/민 21/눅 21;민 22/민 23/눅 22;민 24/민 25/눅 23;민 26/민 27/눅 24;민 28/민 29/요 1;민 30/민 31/요 2;민 32/민 33/요 3;민 34/민 35/요 4;민 36/신 1/요 5;신 2/신 3/요 6;신 4/신 5/요 7;신 6/신 7/요 8;신 8/신 9/요 9;신 10/신 11/요 10;신 12/신 13-14/요 11;신 15/신 16/요 12;신 17/신 18/요 13;신 19/신 20/요 14;신 21/신 22/요 15;신 23/신 24/요 16;신 25/신 26/요 17;신 27:1-28:19/신 28:20-68/요 18;신 29/신 30/요 19;신 31/신 32/요 20;신 33-34/수 1/요 21",
+/* 4월 */ "수 2/수 3/시 1,2;수 4/수 5:1-6:5/시 3,4;수 6:6-27/수 7/시 5,6;수 8/수 9/시 7,8;수 10/수 11/시 9;수 12-13/수 14-15/시 10;수 16-17/수 18-19/시 11,12;수 20-21/수 22/시 13,14;수 23/수 24/시 15,16;삿 1/삿 2/시 17;삿 3/삿 4/시 18;삿 5/삿 6/시 19;삿 7/삿 8/시 20,21;삿 9/삿 10:1-11:11/시 22;삿 11:12-40/삿 12/시 23,24;삿 13/삿 14/시 25;삿 15/삿 16/시 26,27;삿 17/삿 18/시 28,29;삿 19/삿 20/시 30;삿 21/룻기 1/시 31;룻기 2/룻기 3-4/시 32;삼상 1/삼상 2/시 33;삼상 3/삼상 4/시 34;삼상 5-6/삼상 7-8/시 35;삼상 9/삼상 10/시 36;삼상 11/삼상 12/시 37;삼상 13/삼상 14/시 38;삼상 15/삼상 16/시 39;삼상 17/삼상 18/시 40,41;삼상 19/삼상 20/시 42,43",
+/* 5월 */ "삼상 21-22/삼상 23/시 44;삼상 24/삼상 25/시 45;삼상 26/삼상 27/시 46,47;삼상 28/삼상 29-30/시 48;삼상 31/삼하 1/시 49;삼하 2/삼하 3/시 50;삼하 4-5/삼하 6/시 51;삼하 7/삼하 8-9/시 52-54;삼하 10/삼하 11/시 55;삼하 12/삼하 13/시 56,57;삼하 14/삼하 15/시 58,59;삼하 16/삼하 17/시 60,61;삼하 18/삼하 19/시 62,63;삼하 20/삼하 21/시 64,65;삼하 22/삼하 23/시 66,67;삼하 24/왕상 1/시 68;왕상 2/왕상 3/시 69;왕상 4-5/왕상 6/시 70,71;왕상 7/왕상 8/시 72;왕상 9/왕상 10/시 73;왕상 11/왕상 12/시 74;왕상 13/왕상 14/시 75,76;왕상 15/왕상 16/시 77;왕상 17/왕상 18/시 78:1-37;왕상 19/왕상 20/시 78:38-72;왕상 21/왕상 22/시 79;왕하 1/왕하 2/시 80;왕하 3/왕하 4/시 81,82;왕하 5/왕하 6/시 83,84;왕하 7/왕하 8/시 85;왕하 9/왕하 10/시 86,87",
+/* 6월 */ "왕하 11,12/왕하 13/시 88;왕하 14/왕하 15/시 89;왕하 16/왕하 17/시 90;왕하 18/왕하 19/시 91;왕하 20/왕하 21/시 92,93;왕하 22/왕하 23/시 94;왕하 24/왕하 25/시 95,96;대상 1:1-2:55/대상 3:1-4:43/시 97,98;대상 5:1-6:81/대상 7:1-8:40/시 99-101;대상 9:1-10:14/대상 11:1-12:40/시 102;대상 13:1-14:17/대상 15/시 103;대상 16/대상 17/시 104;대상 18/대상 19:1-20:8/시 105;대상 21/대상 22/시 106;대상 23/대상 24:1-25:31/시 107;대상 26:1-27:34/대상 28/시 108,109;대상 29/대하 1/시 110,111;대하 2/대하 3:1-4:21/시 112,113;대하 5:1-6:11/대하 6:12-42/시 114,115;대하 7/대하 8/시 116;대하 9/대하 10/시 117,118;대하 11:1-12:16/대하 13/시 119:1-24;대하 14:1-15:19/대하 16/시 119:25-48;대하 17/대하 18/시 119:49-72;대하 19:1-20:37/대하 21/시 119:73-96;대하 22:1-23:21/대하 24/시 119:97-120;대하 25/대하 26/시 119:121-144;대하 27:1-28:27/대하 29/시 119:145-176;대하 30/대하 31/시 120-122;대하 32/대하 33/시 123-125",
+/* 7월 */ "대하 34/대하 35/시 126-128;대하 36/스 1/시 129-131;스 2/스 3/시 132-134;스 4/스 5/시 135,136;스 6/스 7/시 137-138;스 8/스 9/시 139;스 10/느 1/시 140,141;느 2/느 3/시 142,143;느 4/느 5/시 144;느 6/느 7/시 145;느 8/느 9/시 146,147;느 10/느 11/시 148;느 12/느 13/시 149,150;에 1/에 2/행 1;에 3/에 4/행 2;에 5/에 6/행 3;에 7/에 8/행 4;에 9-10/욥 1/행 5;욥 2/욥 3/행 6;욥 4/욥 5/행 7;욥 6/욥 7/행 8;욥 8/욥 9/행 9;욥 10/욥 11/행 10;욥 12/욥 13/행 11;욥 14/욥 15/행 12;욥 16-17/욥 18/행 13;욥 19/욥 20/행 14;욥 21/욥 22/행 15;욥 23/욥 24/행 16;욥 25-26/욥 27/행 17;",
+/* 8월 */ "욥 30/욥 31/행 19;욥 32/욥 33/행 20;욥 34/욥 35/행 21;욥 36/욥 37/행 22;욥 38/욥 39/행 23;욥 40/욥 41/행 24;욥 42/잠 1/행 25;잠 2/잠 3/행 26;잠 4/잠 5/행 27;잠 6/잠 7/행 28;잠 8/잠 9/롬 1;잠 10/잠 11/롬 2;잠 12/잠 13/롬 3;잠 14/잠 15/롬 4;잠 16/잠 17/롬 5;잠 18/잠 19/롬 6;잠 20/잠 21/롬 7;잠 22/잠 23/롬 8;잠 24/잠 25/롬 9;잠 26/잠 27/롬 10;잠 28/잠 29/롬 11;잠 30/잠 31/롬 12;전 1/전 2/롬 13;전 3/전 4/롬 14;전 5/전 6/롬 15;전 7/전 8/롬 16;전 9/전 10/고전 1;전 11/전 12/고전 2;아 1/아 2/고전 3;아 3/아 4/고전 4;아 5/아 6/고전 5",
+/* 9월 */ "아 7/아 8/고전 6;사 1/사 2/고전 7;사 3-4/사 5/고전 8;사 6/사 7/고전 9;사 8:1-9:7/사 9:8-10:4/고전 10;사 10:5-34/사 11-12/고전 11;사 13/사 14/고전 12;사 15/사 16/고전 13;사 17-18/사 19-20/고전 14;사 21/사 22/고전 15;사 23/사 24/고전 16;사 25/사 26/고후 1;사 27/사 28/고후 2;사 29/사 30/고후 3;사 31/사 32/고후 4;사 33/사 34/고후 5;사 35/사 36/고후 6;사 37/사 38/고후 7;사 39/사 40/고후 8;사 41/사 42/고후 9;사 43/사 44/고후 10;사 45/사 46/고후 11;사 47/사 48/고후 12;사 49/사 50/고후 13;사 51/사 52/갈 1;사 53/사 54/갈 2;사 55/사 56/갈 3;사 57/사 58/갈 4;사 59/사 60/갈 5;사 61/사 62/갈 6",
+/* 10월 */ "사 63/사 64/엡 1;사 65/사 66/엡 2;렘 1/렘 2/엡 3;렘 3/렘 4/엡 4;렘 5/렘 6/엡 5;렘 7/렘 8/엡 6;렘 9/렘 10/빌 1;렘 11/렘 12/빌 2;렘 13/렘 14/빌 3;렘 15/렘 16/빌 4;렘 17/렘 18/골 1;렘 19/렘 20/골 2;렘 21/렘 22/골 3;렘 23/렘 24/골 4;렘 25/렘 26/살전 1;렘 27/렘 28/살전 2;렘 29/렘 30-31/살전 3;렘 32/렘 33/살전 4;렘 34/렘 35/살전 5;렘 36-37/렘 38/살후 1;렘 39/렘 40/살후 2;렘 41/렘 42/살후 3;렘 43/렘 44/딤전 1;렘 45/렘 46/딤전 2;렘 47/렘 48/딤전 3;렘 49/렘 50/딤전 4;렘 51/렘 52/딤전 5;애 1/애 2/딤전 6;애 3/애 4/딤후 1;애 5/겔 1/딤후 2;겔 2/겔 3/딤후 3",
+/* 11월 */ "겔 4/겔 5/딤후 4;겔 6/겔 7/딛 1;겔 8/겔 9/딛 2;겔 10/겔 11/딛 3;겔 12/겔 13/몬 1;겔 14/겔 15/히 1;겔 16/겔 17/히 2;겔 18/겔 19/히 3;겔 20/겔 21/히 4;겔 22/겔 23/히 5;겔 24/겔 25/히 6;겔 26/겔 27/히 7;겔 28/겔 29/히 8;겔 30/겔 31/히 9;겔 32/겔 33/히 10;겔 34/겔 35/히 11;겔 36/겔 37/히 12;겔 38/겔 39/히 13;겔 40/겔 41/약 1;겔 42/겔 43/약 2;겔 44/겔 45/약 3;겔 46/겔 47/약 4;겔 48/단 1/약 5;단 2/단 3/벧전 1;단 4/단 5/벧전 2;단 6/단 7/벧전 3;단 8/단 9/벧전 4;단 10/단 11/벧전 5;단 12/호 1/벧후 1;호 2/호 3-4/벧후 2",
+/* 12월 */ "호 5-6/호 7/벧후 3;호 8/호 9/요일 1;호 10/호 11/요일 2;호 12/호 13/요일 3;호 14/욜 1/요일 4;욜 2/욜 3/요일 5;암 1/암 2/요이 1;암 3/암 4/요삼 1;암 5/암 6/유 1;암 7/암 8/계 1;암 9/옵 1/계 2;욘 1/욘 2/계 3;욘 3/욘 4/계 4;미 1/미 2/계 5;미 3/미 4/계 6;미 5/미 6/계 7;미 7/나 1/계 8;나 2/나 3/계 9;합 1/합 2/계 10;합 3/습 1/계 11;습 2/습 3/계 12;학 1/학 2/계 13;슥 1/슥 2/계 14;슥 3/슥 4/계 15;슥 5/슥 6/계 16;슥 7/슥 8/계 17;슥 9/슥 10/계 18;슥 11/슥 12:1-13:1/계 19;슥 13:2-9/슥 14/계 20;말 1/말 2/계 21;말 3/말 4/계 22"
+];
+
+var BOOKS = {
+  "창":"창세기","출":"출애굽기","레":"레위기","민":"민수기","신":"신명기","수":"여호수아",
+  "삿":"사사기","룻기":"룻기","삼상":"사무엘상","삼하":"사무엘하","왕상":"열왕기상","왕하":"열왕기하",
+  "대상":"역대상","대하":"역대하","스":"에스라","느":"느헤미야","에":"에스더","욥":"욥기",
+  "시":"시편","잠":"잠언","전":"전도서","아":"아가","사":"이사야","렘":"예레미야",
+  "애":"예레미야애가","겔":"에스겔","단":"다니엘","호":"호세아","욜":"요엘","암":"아모스",
+  "옵":"오바댜","욘":"요나","미":"미가","나":"나훔","합":"하박국","습":"스바냐",
+  "학":"학개","슥":"스가랴","말":"말라기",
+  "마":"마태복음","막":"마가복음","눅":"누가복음","요":"요한복음","행":"사도행전","롬":"로마서",
+  "고전":"고린도전서","고후":"고린도후서","갈":"갈라디아서","엡":"에베소서","빌":"빌립보서","골":"골로새서",
+  "살전":"데살로니가전서","살후":"데살로니가후서","딤전":"디모데전서","딤후":"디모데후서","딛":"디도서",
+  "몬":"빌레몬서","히":"히브리서","약":"야고보서","벧전":"베드로전서","벧후":"베드로후서",
+  "요일":"요한1서","요이":"요한2서","요삼":"요한3서","유":"유다서","계":"요한계시록"
+};
+
+var YEAR = 2027;
+var STORAGE_KEY = "bible-reading-2027-3ch-v1";
+var DOW = ["일","월","화","수","목","금","토"];
+
+/* 날짜별 데이터 구축 */
+var DAYS = [];            // {key, month(1-12), date, items:[abbr...]}
+var BY_KEY = {};
+PLAN.forEach(function(monthStr, mi){
+  monthStr.split(";").forEach(function(dayStr, di){
+    var key = YEAR + "-" + pad(mi+1) + "-" + pad(di+1);
+    var items = dayStr.trim() === "" ? [] : dayStr.split("/").map(function(s){return s.trim();});
+    var day = { key:key, month:mi+1, date:di+1, items:items };
+    DAYS.push(day); BY_KEY[key] = day;
+  });
+});
+var TOTAL_ITEMS = DAYS.reduce(function(n,d){return n + d.items.length;}, 0);
+var TOTAL_DAYS = DAYS.filter(function(d){return d.items.length > 0;}).length;
+
+function pad(n){ return (n < 10 ? "0" : "") + n; }
+function keyOf(y,m,d){ return y + "-" + pad(m) + "-" + pad(d); }
+function dateOfKey(key){
+  var p = key.split("-");
+  return new Date(+p[0], +p[1]-1, +p[2]);
+}
+function todayKey(){
+  var t = new Date();
+  return keyOf(t.getFullYear(), t.getMonth()+1, t.getDate());
+}
+var TODAY = todayKey();
+var START = YEAR + "-01-01", END = YEAR + "-12-31";
+
+/* 저장 */
+var checks = load();
+function load(){
+  try{
+    var raw = localStorage.getItem(STORAGE_KEY);
+    if(!raw) return {};
+    var obj = JSON.parse(raw);
+    return (obj && typeof obj === "object") ? obj : {};
+  }catch(e){ return {}; }
+}
+function save(){
+  try{ localStorage.setItem(STORAGE_KEY, JSON.stringify(checks)); }catch(e){}
+}
+function dayChecks(key){
+  var c = checks[key];
+  return Array.isArray(c) ? c : [false,false,false];
+}
+function checkedCount(day){
+  var c = dayChecks(day.key), n = 0;
+  day.items.forEach(function(_, i){ if(c[i]) n++; });
+  return n;
+}
+function isComplete(day){ return day.items.length > 0 && checkedCount(day) === day.items.length; }
+
+/* 약어 -> 전체 이름 표기 (예: "창 1" -> "창세기 1장", "시 119:1-24" -> "시편 119:1-24") */
+function fullName(abbr){
+  var m = abbr.match(/^(\D+?)\s+(.+)$/);
+  if(!m) return abbr;
+  var book = BOOKS[m[1]] || m[1];
+  var rest = m[2];
+  if(rest.indexOf(":") !== -1) return book + " " + rest;
+  var unit = (m[1] === "시") ? "편" : "장";
+  return book + " " + rest + unit;
+}
+
+/* 상태 */
+var selectedKey = (TODAY < START) ? START : (TODAY > END ? END : TODAY);
+var calMonth = (TODAY >= START && TODAY <= END) ? (+TODAY.slice(5,7)) : 1;
+var missedExpanded = false;
+
+var $ = function(id){ return document.getElementById(id); };
+var toastTimer = null;
+function toast(msg){
+  var t = $("toast");
+  t.textContent = msg;
+  t.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){ t.classList.remove("show"); }, 2400);
+}
+
+function fmtDate(key){
+  var d = dateOfKey(key);
+  return (d.getMonth()+1) + "월 " + d.getDate() + "일 (" + DOW[d.getDay()] + ")";
+}
+
+/* 통계 */
+function stats(){
+  var doneItems = 0, doneDays = 0, missedItems = 0, missedDays = [];
+  DAYS.forEach(function(day){
+    var n = checkedCount(day);
+    doneItems += n;
+    if(isComplete(day)) doneDays++;
+    if(day.key < TODAY && day.items.length > 0 && n < day.items.length){
+      missedItems += day.items.length - n;
+      missedDays.push(day);
+    }
+  });
+  /* 연속 읽기: 오늘(미완료면 어제)부터 거꾸로, 분량 없는 날은 건너뜀 */
+  var streak = 0;
+  if(TODAY >= START){
+    var cursor = dateOfKey(TODAY > END ? END : TODAY);
+    var first = true;
+    while(true){
+      var k = keyOf(cursor.getFullYear(), cursor.getMonth()+1, cursor.getDate());
+      if(k < START) break;
+      var day = BY_KEY[k];
+      if(day.items.length === 0){ /* 쉬는 날 */ }
+      else if(isComplete(day)) streak++;
+      else if(first && k === TODAY){ /* 오늘 아직 안 읽음 — 어제부터 셈 */ }
+      else break;
+      first = false;
+      cursor.setDate(cursor.getDate() - 1);
+    }
+  }
+  return { doneItems:doneItems, doneDays:doneDays, missedItems:missedItems,
+           missedDays:missedDays, streak:streak };
+}
+
+/* 오늘/선택한 날 카드 */
+function renderDay(){
+  var day = BY_KEY[selectedKey];
+  var isToday = selectedKey === TODAY;
+  var kicker, badge = "", badgeCls = "badge";
+  if(TODAY < START && selectedKey === START) kicker = "첫날 분량 미리보기";
+  else if(isToday) kicker = "오늘 읽을 분량";
+  else if(selectedKey < TODAY) kicker = "지난 분량";
+  else kicker = "앞으로 읽을 분량";
+
+  var n = checkedCount(day);
+  if(day.items.length === 0){ badge = "분량 없는 날"; }
+  else if(n === day.items.length){ badge = "완료"; badgeCls += " done"; }
+  else if(selectedKey < TODAY){ badge = "밀린 분량 " + (day.items.length - n) + "개"; badgeCls += " missed"; }
+  else if(n > 0){ badge = n + " / " + day.items.length + " 읽음"; }
+
+  var html = '<div class="day-head"><div>'
+    + '<div class="day-kicker">' + kicker + '</div>'
+    + '<div class="day-title">' + fmtDate(selectedKey) + '</div>'
+    + '<div class="day-status">' + YEAR + '년 성경 통독 · 하루 세 장</div>'
+    + '</div>' + (badge ? '<span class="' + badgeCls + '">' + badge + '</span>' : '') + '</div>';
+
+  if(day.items.length === 0){
+    html += '<div class="empty-day">이날은 교회 계획표에 분량이 비어 있어요.<br>밀린 분량이 있으면 따라잡기 좋은 날이에요.</div>';
+  }else{
+    var c = dayChecks(day.key);
+    html += '<ul class="items">';
+    day.items.forEach(function(item, i){
+      html += '<li><button type="button" class="item' + (c[i] ? " checked" : "") + '" data-idx="' + i + '" aria-pressed="' + !!c[i] + '">'
+        + '<span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span>'
+        + '<span class="name">' + fullName(item) + '</span>'
+        + '<span class="abbr">' + item + '</span>'
+        + '</button></li>';
+    });
+    html += '</ul>';
+    var allDone = n === day.items.length;
+    html += '<div class="day-actions">'
+      + '<button type="button" class="btn primary" id="toggleAll">' + (allDone ? "체크 모두 해제" : "세 장 모두 읽었어요") + '</button>'
+      + (selectedKey === clampToday() ? "" : '<button type="button" class="btn ghost" id="backToday">' + (TODAY < START ? "첫날로" : "오늘로") + '</button>')
+      + '</div>';
+  }
+  $("dayCard").innerHTML = html;
+
+  Array.prototype.forEach.call($("dayCard").querySelectorAll(".item"), function(btn){
+    btn.addEventListener("click", function(){
+      toggleItem(selectedKey, +btn.getAttribute("data-idx"));
+    });
+  });
+  var ta = $("toggleAll");
+  if(ta) ta.addEventListener("click", function(){
+    var d = BY_KEY[selectedKey];
+    var target = !isComplete(d);
+    checks[selectedKey] = d.items.map(function(){ return target; });
+    if(!target) delete checks[selectedKey];
+    save(); renderAll();
+    if(target) toast(fmtDate(selectedKey) + " 분량 완료!");
+  });
+  var bt = $("backToday");
+  if(bt) bt.addEventListener("click", function(){ selectDay(clampToday(), true); });
+}
+
+function clampToday(){ return TODAY < START ? START : (TODAY > END ? END : TODAY); }
+
+function toggleItem(key, idx){
+  var day = BY_KEY[key];
+  var c = dayChecks(key).slice();
+  c[idx] = !c[idx];
+  checks[key] = c;
+  if(c.every(function(v){ return !v; })) delete checks[key];
+  save(); renderAll();
+  if(isComplete(day)) toast(fmtDate(key) + " 분량 완료! 잘하셨어요.");
+}
+
+/* 통계 카드 */
+function renderStats(){
+  var s = stats();
+  var rate = TOTAL_ITEMS ? (s.doneItems / TOTAL_ITEMS * 100) : 0;
+  $("statRate").innerHTML = (Math.round(rate * 10) / 10) + "<small>%</small>";
+  $("statDays").innerHTML = s.doneDays + "<small>일</small>";
+  $("statStreak").innerHTML = s.streak + "<small>일</small>";
+  $("statMissed").innerHTML = s.missedItems + "<small>개</small>";
+  $("progressFill").style.width = rate + "%";
+  $("progressBar").setAttribute("aria-valuenow", Math.round(rate));
+  $("progressNote").textContent = "읽은 분량 " + s.doneItems + " / " + TOTAL_ITEMS + "개 · 완료한 날 " + s.doneDays + " / " + TOTAL_DAYS + "일";
+
+  if(TODAY < START){
+    var days = Math.round((dateOfKey(START) - dateOfKey(TODAY)) / 86400000);
+    $("progressHint").textContent = "2027년 1월 1일 시작까지 " + days + "일 남았어요. 첫날 분량을 미리 확인해 보세요.";
+    $("introSub").textContent = "2027년 1월 1일부터 하루 세 장씩, 12월 31일 요한계시록 22장으로 마쳐요.";
+  }else if(TODAY > END){
+    $("progressHint").textContent = s.doneItems === TOTAL_ITEMS
+      ? "2027년 성경 통독을 완독하셨어요. 축하합니다!"
+      : "2027년 계획표 기간이 끝났어요. 남은 분량은 달력에서 눌러 마저 체크할 수 있어요.";
+  }else{
+    var left = Math.round((dateOfKey(END) - dateOfKey(TODAY)) / 86400000);
+    $("progressHint").textContent = "12월 31일까지 " + left + "일 남았어요. 오늘도 세 장, 함께 읽어요.";
+  }
+  return s;
+}
+
+/* 달력 */
+function renderCalendar(){
+  $("calTitle").textContent = YEAR + "년 " + calMonth + "월";
+  $("prevMonth").disabled = calMonth <= 1;
+  $("nextMonth").disabled = calMonth >= 12;
+
+  var html = DOW.map(function(d, i){
+    return '<div class="cal-dow' + (i === 0 ? " sun" : "") + '">' + d + '</div>';
+  }).join("");
+
+  var firstDow = new Date(YEAR, calMonth - 1, 1).getDay();
+  for(var i = 0; i < firstDow; i++) html += '<div class="cal-cell blank"></div>';
+
+  DAYS.filter(function(d){ return d.month === calMonth; }).forEach(function(day){
+    var n = checkedCount(day);
+    var cls = "cal-cell";
+    if(day.items.length === 0) cls += " rest";
+    else if(n === day.items.length) cls += " complete";
+    else if(n > 0) cls += " partial";
+    else if(day.key < TODAY) cls += " missed";
+    if(day.key === TODAY) cls += " today";
+    if(day.key === selectedKey) cls += " selected";
+    var dots = day.items.map(function(_, i){
+      return '<i class="' + (dayChecks(day.key)[i] ? "on" : "") + '"></i>';
+    }).join("");
+    var label = fmtDate(day.key) + (day.items.length ? " " + day.items.map(fullName).join(", ") : " 분량 없음");
+    html += '<button type="button" class="' + cls + '" data-key="' + day.key + '" aria-label="' + label + '">'
+      + '<span>' + day.date + '</span><span class="dots">' + dots + '</span></button>';
+  });
+  $("calGrid").innerHTML = html;
+  Array.prototype.forEach.call($("calGrid").querySelectorAll("[data-key]"), function(btn){
+    btn.addEventListener("click", function(){ selectDay(btn.getAttribute("data-key"), true); });
+  });
+}
+
+function selectDay(key, scroll){
+  selectedKey = key;
+  calMonth = BY_KEY[key].month;
+  renderAll();
+  if(scroll){
+    $("dayCard").scrollIntoView({ behavior:"smooth", block:"start" });
+  }
+}
+
+/* 밀린 분량 */
+function renderMissed(s){
+  var box = $("missedBox");
+  if(TODAY < START){
+    $("missedHint").textContent = "아직 시작 전이에요.";
+    box.innerHTML = '<div class="all-clear">1월 1일부터 매일 분량이 여기에 쌓이지 않도록, 하루 세 장씩 읽어 보세요.</div>';
+    return;
+  }
+  if(s.missedDays.length === 0){
+    $("missedHint").textContent = "밀린 분량이 없어요.";
+    box.innerHTML = '<div class="all-clear">지금까지 분량을 모두 읽으셨어요. 훌륭해요!</div>';
+    return;
+  }
+  $("missedHint").textContent = s.missedDays.length + "일치, 총 " + s.missedItems + "개 분량이 남아 있어요. 날짜를 누르면 바로 체크할 수 있어요.";
+  var show = missedExpanded ? s.missedDays : s.missedDays.slice(0, 10);
+  var html = '<ul class="missed-list">';
+  show.forEach(function(day){
+    var c = dayChecks(day.key);
+    var rest = day.items.filter(function(_, i){ return !c[i]; });
+    html += '<li><button type="button" class="missed-row" data-key="' + day.key + '">'
+      + '<span class="d">' + day.month + "/" + day.date + '</span>'
+      + '<span class="r">' + rest.map(fullName).join(" · ") + '</span>'
+      + '<span class="left">' + rest.length + '개 남음</span>'
+      + '</button></li>';
+  });
+  html += '</ul>';
+  if(s.missedDays.length > 10){
+    html += '<div class="day-actions"><button type="button" class="btn ghost" id="missedToggle">'
+      + (missedExpanded ? "접기" : "나머지 " + (s.missedDays.length - 10) + "일 모두 보기") + '</button></div>';
+  }
+  box.innerHTML = html;
+  Array.prototype.forEach.call(box.querySelectorAll("[data-key]"), function(btn){
+    btn.addEventListener("click", function(){ selectDay(btn.getAttribute("data-key"), true); });
+  });
+  var t = $("missedToggle");
+  if(t) t.addEventListener("click", function(){ missedExpanded = !missedExpanded; renderAll(); });
+}
+
+/* 위젯 */
+function renderWidget(){
+  var key = clampToday();
+  var day = BY_KEY[key];
+  var s = stats();
+  var rate = TOTAL_ITEMS ? Math.round(s.doneItems / TOTAL_ITEMS * 1000) / 10 : 0;
+  var title, list = "";
+  if(TODAY < START){
+    title = "1월 1일부터 시작해요";
+  }else if(day.items.length === 0){
+    title = "오늘은 분량 없는 날";
+  }else{
+    title = isComplete(day) ? "오늘 분량 완료!" : "오늘 읽을 분량";
+  }
+  if(day.items.length){
+    var c = dayChecks(key);
+    list = "<ul>" + day.items.map(function(item, i){
+      return '<li class="' + (c[i] ? "done" : "") + '">' + (c[i] ? "✓ " : "") + fullName(item) + '</li>';
+    }).join("") + "</ul>";
+  }
+  $("widget").innerHTML =
+    '<div class="w-date">' + (TODAY < START ? "2027년 성경 통독 · 하루 세 장" : fmtDate(key) + " · 하루 세 장") + '</div>'
+    + '<div class="w-title">' + title + '</div>'
+    + list
+    + '<div class="w-prog">진도율 ' + rate + '% · 연속 ' + s.streak + '일</div>';
+}
+
+function renderAll(){
+  renderDay();
+  var s = renderStats();
+  renderCalendar();
+  renderMissed(s);
+  renderWidget();
+}
+
+/* 달력 이동 */
+$("prevMonth").addEventListener("click", function(){ if(calMonth > 1){ calMonth--; renderCalendar(); } });
+$("nextMonth").addEventListener("click", function(){ if(calMonth < 12){ calMonth++; renderCalendar(); } });
+$("goToday").addEventListener("click", function(){ selectDay(clampToday(), true); });
+
+/* 기록 내보내기 / 가져오기 / 초기화 */
+$("exportBtn").addEventListener("click", function(){
+  var payload = JSON.stringify({ app:"bible-reading-2027-3ch", exportedAt:new Date().toISOString(), checks:checks }, null, 2);
+  var blob = new Blob([payload], { type:"application/json" });
+  var a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "성경읽기-기록-2027.json";
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 500);
+  toast("기록 파일을 내보냈어요.");
+});
+$("importBtn").addEventListener("click", function(){ $("importFile").click(); });
+$("importFile").addEventListener("change", function(ev){
+  var file = ev.target.files && ev.target.files[0];
+  ev.target.value = "";
+  if(!file) return;
+  var reader = new FileReader();
+  reader.onload = function(){
+    try{
+      var obj = JSON.parse(String(reader.result));
+      var incoming = obj && obj.checks ? obj.checks : obj;
+      if(!incoming || typeof incoming !== "object") throw new Error("bad");
+      var clean = {}, count = 0;
+      Object.keys(incoming).forEach(function(k){
+        if(BY_KEY[k] && Array.isArray(incoming[k])){
+          clean[k] = incoming[k].map(function(v){ return !!v; });
+          count++;
+        }
+      });
+      checks = clean;
+      save(); renderAll();
+      toast("기록을 가져왔어요. (" + count + "일치)");
+    }catch(e){
+      toast("기록 파일을 읽지 못했어요.");
+    }
+  };
+  reader.readAsText(file);
+});
+$("resetBtn").addEventListener("click", function(){ $("resetModal").classList.add("open"); });
+$("resetCancel").addEventListener("click", function(){ $("resetModal").classList.remove("open"); });
+$("resetModal").addEventListener("click", function(ev){
+  if(ev.target === $("resetModal")) $("resetModal").classList.remove("open");
+});
+$("resetConfirm").addEventListener("click", function(){
+  checks = {};
+  save(); renderAll();
+  $("resetModal").classList.remove("open");
+  toast("기록을 초기화했어요.");
+});
+
+renderAll();
+</script>
+</body>
+</html>
